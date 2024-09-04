@@ -1,35 +1,89 @@
+## 文档信息
+
+- 创建日期: `2024-09-04`
+- 最后更新: `2024-09-04`
+- 修订次数: 4
+- 镜像站维护者: 请填补信息
+- 文档维护者: [@ccmywish](https://github.com/ccmywish)
+- 文档贡献者: 请填补信息
+- 文档维护与讨论: https://github.com/RubyMetric/chsrc/discussions/62
+
+<br>
+
 ## 源站
 
-1. 源站首页: https://rubygems.org/
-2. 源站换源地址: https://rubygems.org/
+- 源站首页: https://rubygems.org/
+- 源站换源地址: https://rubygems.org/
 
 <br>
 
 ## 所有镜像站
 
-1. - [x] RubyChina：https://gems.ruby-china.com/
+#### RubyChina
 
-2. - [x] 中国科学技术大学: https://mirrors.ustc.edu.cn/rubygems/
+- 镜像地址: https://gems.ruby-china.com/
+- 检查时间: 2024-09-04
+- [x] 镜像状态: ✅当前可用
 
-3. - [ ] 清华大学: https://mirrors.tuna.tsinghua.edu.cn/
+<br>
 
-    实现不够。https://github.com/tuna/issues/issues/374
+#### 中国科学技术大学
 
-4. - [ ] 北京外国语大学: https://mirrors.bfsu.edu.cn/rubygems/
+- 镜像地址: https://mirrors.ustc.edu.cn/rubygems/
+- 检查时间: 2024-09-04
+- [x] 镜像状态: ✅当前可用 
 
-    实现不够。https://github.com/tuna/issues/issues/374
+<br>
 
-5. - [ ] 腾讯: https://mirrors.tencent.com/rubygems/
+#### 清华大学
 
-    缺乏 `versions` 文件。检查时间：2024-09-04
+- 镜像地址: https://mirrors.tuna.tsinghua.edu.cn/
+- 检查时间: 2024-09-04
+- [ ] 镜像状态: ❌当前不可用 
 
-6. - [ ] 阿里: https://mirrors.aliyun.com/rubygems
+    实现不足 https://github.com/tuna/issues/issues/374
 
-    缺乏 `versions` 文件。检查时间：2024-09-04
+<br>
 
-7. - [ ] 华为: https://mirrors.huaweicloud.com/repository/rubygems/ 
+#### 北京外国语大学
 
-    版本太过老旧。检查时间：2024-09-04
+- 镜像地址: https://mirrors.bfsu.edu.cn/rubygems/
+- 检查时间: 2024-09-04
+- [ ] 镜像状态: ❌当前不可用 
+
+    实现不足 https://github.com/tuna/issues/issues/374
+
+<br>
+
+#### 腾讯
+
+- 镜像地址: https://mirrors.tencent.com/rubygems/
+- 检查时间: 2024-09-04
+- [ ] 镜像状态: ❌当前不可用 
+
+    缺乏 `versions` 文件
+
+<br>
+
+#### 阿里
+
+- 镜像地址: https://mirrors.aliyun.com/rubygems
+- 检查时间：2024-09-04
+- [ ] 镜像状态: ❌当前不可用 
+    
+    缺乏 `versions` 文件
+    
+
+
+<br>
+
+#### 华为
+
+- 镜像地址: https://mirrors.huaweicloud.com/repository/rubygems/  
+- 检查时间：2024-09-04
+- [ ] 镜像状态: ❌当前不可用 
+
+    版本太过老旧
 
     ![image](https://github.com/user-attachments/assets/4a4b67a9-add5-4004-8038-e9ce73bc1797)
 
