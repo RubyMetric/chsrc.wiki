@@ -1,31 +1,33 @@
-# 🤝贡献 
+# ✏️贡献 
 
 **每个人都可以创建新的页面以及更新页面！**
 
-欢迎互相帮助持续更新镜像站的可用信息，`chsrc` 将根据 Wiki 的最新状态信息来实现。
+欢迎互相帮助持续更新镜像站的可用信息，`chsrc` 将根据 `Wiki` 的最新状态信息来实现。
 
 <br>
 
-# 💡说明
+# 🪴说明
 
-每一个 Target 都应该有对应的:
+有关**镜像站**和**源**等术语，请参考 [doc/Write-A-Recipe-Even-If-You-Dont-Know-C.md](https://github.com/RubyMetric/chsrc/blob/main/doc/Write-A-Recipe-Even-If-You-Dont-Know-C.md#%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5)
 
-1. 镜像站Wiki页: `<Target-Name>-MirrorSite`
+<br>
 
-    若没有，你可创建一个，可使用模版 https://github.com/RubyMetric/chsrc/wiki/Target-MirrorSite-Template
+每一个 `Target` 都应该拥有三个页面:
+
+1. 镜像站`Wiki`页: `<Target-Name>-MirrorSite`
 
 2. 镜像站讨论页
 
-    https://github.com/RubyMetric/chsrc/discussions/<ID>
-
-3. 换源方法讨论页: 
+3. 换源方法讨论页
     
-    https://github.com/RubyMetric/chsrc/discussions/<ID>
+讨论页在Discussions区域: https://github.com/RubyMetric/chsrc/discussions/<ID>
+
+若没有`Wiki`页，你可以使用[Wiki模版](https://github.com/RubyMetric/chsrc/wiki/Target-MirrorSite-Template)创建一个
 
 <br>
 
 
-# 教育网镜像站
+# 📖教育网镜像站
 
 | 镜像站名称 | 镜像站URL | chsrc 支持 | 备注 |
 |---|---|:-:|---|
@@ -39,7 +41,7 @@
 
 <br>
 
-# 商业公司镜像站
+# ⚖️商业公司镜像站
 
 | 镜像站名称 | 镜像站URL | chsrc 支持 | 备注 |
 |---|---|---|---|
