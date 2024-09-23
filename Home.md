@@ -14,15 +14,20 @@
 
 每一个 `Target` 都应该拥有三个页面:
 
-1. 镜像站`Wiki`页: `<Target-Name>-MirrorSite`
+1. 镜像站 `Wiki` 页
 
 2. 镜像站讨论页
 
 3. 换源方法讨论页
-    
-讨论页在Discussions区域: https://github.com/RubyMetric/chsrc/discussions/<ID>
 
-若没有`Wiki`页，你可以使用[Wiki模版](https://github.com/RubyMetric/chsrc/wiki/Target-MirrorSite-Template)创建一个
+<br>
+
+说明：
+1. `Wiki` 页的名字为 `<TargetName>-MirrorSite`
+2. 若没有 `Wiki`页，你可以使用 [Wiki模版](https://github.com/RubyMetric/chsrc/wiki/Target-MirrorSite-Template) 创建一个
+3. 讨论页在 [Discussions](https://github.com/RubyMetric/chsrc/discussions)
+
+
 
 <br>
 
