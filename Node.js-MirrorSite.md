@@ -2,8 +2,7 @@
 
 - 创建日期: `2024-09-23`
 - 最后更新: `2024-09-23`
-- 镜像站维护者: 请填补信息
-- 文档维护者: 请填补信息
+- 文档维护者: **欢迎成为维护者**
 - 文档贡献者: [@ccmywish](https://github.com/ccmywish)
 - 文档维护与讨论: https://github.com/RubyMetric/chsrc/discussions/85
 
