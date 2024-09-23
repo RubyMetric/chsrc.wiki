@@ -47,7 +47,9 @@
 
 - 镜像地址: https://mirrors.zju.edu.cn/npm
 - 检查时间: 2024-09-23
-- 镜像状态: ✅当前可用
+- 镜像状态: ❌已废弃
+
+    https://github.com/ZJUSCT/mirror-issues/issues/26
 
 <br>
 
