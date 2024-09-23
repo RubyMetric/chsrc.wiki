@@ -2,11 +2,10 @@
 
 可参考 https://github.com/RubyMetric/chsrc/wiki/Ruby-MirrorSite 的写法
 
-- 创建日期: `20yy-mm-dd`
-- 最后更新: `20yy-mm-dd`
-- 镜像站维护者: 请填补信息
-- 文档维护者: 请填补信息
-- 文档贡献者: 请填补信息
+- 创建日期: `2024-mm-dd`
+- 最后更新: `2024-mm-dd`
+- 文档维护者: **欢迎成为维护者**
+- 文档贡献者: **欢迎贡献**
 - 文档维护与讨论: https://github.com/RubyMetric/chsrc/discussions/<创建对应的discussion>
 
 <br>
@@ -24,7 +23,7 @@
 
 - 镜像地址: https://mirror.example1.com/
 - 检查时间: 202y-mm-dd
-- [x] 镜像状态: ✅当前可用
+- 镜像状态: ✅当前可用
 
 <br>
 
@@ -32,7 +31,7 @@
 
 - 镜像地址: https://mirror.example2.com/
 - 检查时间: 202y-mm-dd
-- [x] 镜像状态: ✅当前可用 
+- 镜像状态: ✅当前可用 
 
 <br>
 
@@ -40,7 +39,7 @@
 
 - 镜像地址: https://mirror.example3.com/
 - 检查时间: 202y-mm-dd
-- [ ] 镜像状态: ❌当前不可用 
+- 镜像状态: ❌当前不可用 
 
     实现不足 https://github.com/example3/issues/issues/374
 
