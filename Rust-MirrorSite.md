@@ -1,9 +1,9 @@
 ## 文档信息
 
-- 创建日期: `2024-09-03`
+- 创建日期: `2024-09-04`
 - 最后更新: `2024-09-24`
 - 文档维护者: **欢迎成为维护者**
-- 文档贡献者: [ccmywish](https://github.com/ccmywish)
+- 文档贡献者: [@ccmywish](https://github.com/ccmywish)
 - 文档维护与讨论: https://github.com/RubyMetric/chsrc/discussions/67
 
 <br>
