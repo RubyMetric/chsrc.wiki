@@ -12,12 +12,14 @@
 
 <br>
 
+**本页下方列出了 `chsrc` 所支持的通用镜像站，对于专用镜像站，如 [RubyChina](https://github.com/RubyMetric/chsrc/blob/main/src/recipe/lang/Ruby.c#L11-L12)，则需要到具体代码文件中查看。**
+
+<br>
+
 每一个 `Target` 都应该拥有三个页面:
 
 1. 镜像站 `Wiki` 页
-
 2. 镜像站讨论页
-
 3. 换源方法讨论页
 
 <br>
@@ -34,19 +36,33 @@
 
 # 📖教育网镜像站
 
+更新时间：`2024-09-24`
+
+**以下排序方式基于各教育网镜像站的权威性、参考价值、服务质量、镜像站速度等多方面综合考量，是一种主观性较强的排序方式。`chsrc` 将会以此排序作为参考（并非作为标准），适当调整推荐给用户使用的源的顺序。**
+
+<br>
+
 | 镜像站名称 | 镜像站URL | chsrc 支持 | 备注 |
 |---|---|:-:|---|
-| 上海交通大学Linux用户组—软件源镜像服务 SJTUG | https://mirrors.sjtug.sjtu.edu.cn/ | 已启用 :white_check_mark: | 重点关注 |
+| MirrorZ 校园网镜像站             | https://mirrors.cernet.edu.cn/ | 已启用 :white_check_mark: | 重点关注|
 | 清华大学开源软件镜像站 Tuna       | https://mirrors.tuna.tsinghua.edu.cn/ | 已启用 :white_check_mark: | 重点关注|
-| 北京外国语大学开源软件镜像站 BFSU | https://mirrors.bfsu.edu.cn/ | 已启用 :white_check_mark: | 重点关注 |
-| 中国科学技术大学开源软件镜像 USTC | https://mirrors.ustc.edu.cn/ | 已启用 :white_check_mark: | 重点关注 |
-| 华中科技大学开源镜像站 HUST | https://mirrors.hust.edu.cn/      | 已支持 :white_check_mark:  | 速度目前测试较慢，暂时少用其源 |
-| 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/       | 已支持但未启用 :large_blue_circle: | 封杀策略过严 |
-
+| 上海交通大学Linux用户组—软件源镜像服务 SJTUG | https://mirrors.sjtug.sjtu.edu.cn/ | 已启用 :white_check_mark: | 重点关注 |
+| 中国科学技术大学开源软件镜像 USTC | https://mirrors.ustc.edu.cn/     | 已启用 :white_check_mark: | 重点关注 |
+| 北京外国语大学开源软件镜像站 BFSU | https://mirrors.bfsu.edu.cn/     | 已启用 :white_check_mark: | 重点关注 |
+| 浙江大学开源软件镜像站            | https://mirrors.zju.edu.cn/     | 已启用 :white_check_mark: | |
+| 兰州大学开源社区镜像站            | https://mirror.lzu.edu.cn/      | 已启用 :white_check_mark: | |
+| 北京大学开源镜像站                | https://mirrors.pku.edu.cn/     | 已启用 :white_check_mark: | |
+| 北京交通大学自由与开源软件镜像站   | https://mirror.bjtu.edu.cn/     | 已启用 :white_check_mark: | |
+| 南方科技大学开源软件镜像站        | https://mirrors.sustech.edu.cn/ | 已启用 :white_check_mark: | |
+| 南京大学开源镜像站               |  https://mirrors.nju.edu.cn/    | 已启用 :white_check_mark: | |
+| 华中科技大学开源镜像站 HUST | https://mirrors.hust.edu.cn/         | 已支持 :white_check_mark:  | 速度目前测试较慢，暂时少用其源 |
+| 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/          | 已支持但未启用 :large_blue_circle: | 封杀策略过严 |
 
 <br>
 
 # ⚖️商业公司镜像站
+
+更新时间：`2024-09-24`
 
 | 镜像站名称 | 镜像站URL | chsrc 支持 | 备注 |
 |---|---|---|---|
