@@ -11,7 +11,7 @@
 
 ## 源站
 
-- 源站首页: https://registry.npmjs.org/
+- 源站首页: https://www.npmjs.com/
 - 源站换源地址: https://registry.npmjs.org/
 
 <br>
@@ -20,7 +20,7 @@
 
 #### npmmirror 镜像站
 
-- 镜像主页: https://npmmirror.com/
+- 站点主页: https://npmmirror.com/
 - 镜像地址: https://registry.npmmirror.com
 - 检查时间: 2024-09-23
 - 镜像状态: ✅当前可用
