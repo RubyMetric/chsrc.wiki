@@ -1,7 +1,7 @@
 ## 文档信息
 
 - 创建日期: `2024-09-04`
-- 最后更新: `2024-09-04`
+- 最后更新: `2024-09-24`
 - 镜像站维护者: 请填补信息
 - 文档维护者: [@ccmywish](https://github.com/ccmywish)
 - 文档贡献者: 请填补信息
@@ -22,7 +22,7 @@
 
 - 镜像地址: https://gems.ruby-china.com/
 - 检查时间: 2024-09-04
-- [x] 镜像状态: ✅当前可用
+- 镜像状态: ✅当前可用
 
 <br>
 
@@ -30,7 +30,7 @@
 
 - 镜像地址: https://mirrors.ustc.edu.cn/rubygems/
 - 检查时间: 2024-09-04
-- [x] 镜像状态: ✅当前可用 
+- 镜像状态: ✅当前可用 
 
 <br>
 
@@ -38,7 +38,7 @@
 
 - 镜像地址: https://mirrors.tuna.tsinghua.edu.cn/
 - 检查时间: 2024-09-04
-- [ ] 镜像状态: ❌当前不可用 
+- 镜像状态: ❌当前不可用 
 
     实现不足 https://github.com/tuna/issues/issues/374
 
@@ -48,7 +48,7 @@
 
 - 镜像地址: https://mirrors.bfsu.edu.cn/rubygems/
 - 检查时间: 2024-09-04
-- [ ] 镜像状态: ❌当前不可用 
+- 镜像状态: ❌当前不可用 
 
     实现不足 https://github.com/tuna/issues/issues/374
 
@@ -58,7 +58,7 @@
 
 - 镜像地址: https://mirrors.tencent.com/rubygems/
 - 检查时间: 2024-09-04
-- [ ] 镜像状态: ❌当前不可用 
+- 镜像状态: ❌当前不可用 
 
     缺乏 `versions` 文件
 
@@ -68,7 +68,7 @@
 
 - 镜像地址: https://mirrors.aliyun.com/rubygems
 - 检查时间：2024-09-04
-- [ ] 镜像状态: ❌当前不可用 
+- 镜像状态: ❌当前不可用 
     
     缺乏 `versions` 文件
     
@@ -80,7 +80,7 @@
 
 - 镜像地址: https://mirrors.huaweicloud.com/repository/rubygems/  
 - 检查时间：2024-09-04
-- [ ] 镜像状态: ❌当前不可用 
+- 镜像状态: ❌当前不可用 
 
     版本太过老旧
 
