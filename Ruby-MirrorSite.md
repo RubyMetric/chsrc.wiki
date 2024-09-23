@@ -2,9 +2,8 @@
 
 - 创建日期: `2024-09-04`
 - 最后更新: `2024-09-24`
-- 镜像站维护者: 请填补信息
 - 文档维护者: [@ccmywish](https://github.com/ccmywish)
-- 文档贡献者: 请填补信息
+- 文档贡献者: **欢迎贡献**
 - 文档维护与讨论: https://github.com/RubyMetric/chsrc/discussions/62
 
 <br>
