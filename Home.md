@@ -36,7 +36,7 @@
 
 # 📖教育网镜像站
 
-更新时间：`2024-09-24`
+更新时间：`2024-10-02`
 
 **以下排序方式基于各教育网镜像站的权威性、参考价值、服务质量、镜像站速度等多方面综合考量，是一种主观性较强的排序方式。`chsrc` 将会以此排序作为参考（并非作为标准），适当调整推荐给用户使用的源的顺序。**
 
@@ -55,7 +55,9 @@
 | 北京交通大学自由与开源软件镜像站   | https://mirror.bjtu.edu.cn/     | 已启用 :white_check_mark: | |
 | 南方科技大学开源软件镜像站        | https://mirrors.sustech.edu.cn/ | 已启用 :white_check_mark: | |
 | 南京大学开源镜像站               |  https://mirrors.nju.edu.cn/    | 已启用 :white_check_mark: | |
-| 华中科技大学开源镜像站 HUST | https://mirrors.hust.edu.cn/         | 已支持 :white_check_mark:  | 速度目前测试较慢，暂时少用其源 |
+| 华中科技大学开源镜像站 HUST | https://mirrors.hust.edu.cn/         | 已启用 :white_check_mark:  | 速度目前测试较慢，暂时少用其源 |
+| 中科院软件所智能软件研究中心开源镜像站 | https://mirror.iscas.ac.cn/ | 已启用 :white_check_mark: | 自 `v0.1.9Beta3`，暂时没有速度测试报告 |
+| 华南农业大学开源软件镜像站  | https://mirrors.scau.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9Beta3`，暂时没有速度测试报告 |
 | 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/          | 已支持但未启用 :large_blue_circle: | 封杀策略过严 |
 
 <br>
