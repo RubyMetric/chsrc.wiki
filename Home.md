@@ -58,6 +58,7 @@
 | 华中科技大学开源镜像站 HUST | https://mirrors.hust.edu.cn/         | 已启用 :white_check_mark:  | 速度目前测试较慢，暂时少用其源 |
 | 中科院软件所智能软件研究中心开源镜像站 | https://mirror.iscas.ac.cn/ | 已启用 :white_check_mark: | 自 `v0.1.9Beta3`，暂时没有速度测试报告 |
 | 华南农业大学开源软件镜像站  | https://mirrors.scau.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9Beta3`，暂时没有速度测试报告 |
+| 南京工业大学开源软件镜像站  | https://mirrors.njtech.edu.cn/        | 已启用 :white_check_mark: | 自 `v0.1.9.6`，暂时没有速度测试报告 |
 | 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/          | 已支持但未启用 :large_blue_circle: | 封杀策略过严 |
 
 <br>
