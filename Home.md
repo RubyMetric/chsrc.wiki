@@ -36,7 +36,7 @@
 
 # 📖教育网镜像站
 
-更新时间：`2024-12-07`
+更新时间：`2025-03-04`
 
 **以下排序方式基于各教育网镜像站的权威性、参考价值、服务质量、镜像站速度等多方面综合考量，是一种主观性较强的排序方式。`chsrc` 将会以此排序作为参考（并非作为标准），适当调整推荐给用户使用的源的顺序。**
 
@@ -56,10 +56,14 @@
 | 南方科技大学开源软件镜像站        | https://mirrors.sustech.edu.cn/ | 已启用 :white_check_mark: | |
 | 南京大学开源镜像站               |  https://mirrors.nju.edu.cn/    | 已启用 :white_check_mark: | |
 | 华中科技大学开源镜像站 HUST | https://mirrors.hust.edu.cn/         | 已启用 :white_check_mark:  | 速度目前测试较慢，暂时少用其源 |
-| 中科院软件所智能软件研究中心开源镜像站 | https://mirror.iscas.ac.cn/ | 已启用 :white_check_mark: | 自 `v0.1.9Beta3`，暂时没有速度测试报告 |
-| 华南农业大学开源软件镜像站  | https://mirrors.scau.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9Beta3`，暂时没有速度测试报告 |
-| 南京工业大学开源软件镜像站  | https://mirrors.njtech.edu.cn/        | 已启用 :white_check_mark: | 自 `v0.1.9.6`，暂时没有速度测试报告 |
+| 中科院软件所智能软件研究中心开源镜像站 | https://mirror.iscas.ac.cn/ | 已启用 :white_check_mark: | 自 `v0.1.9-beta3`，暂无速度报告 |
+| 华南农业大学开源软件镜像站  | https://mirrors.scau.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9-beta3`，暂无速度报告 |
+| 南京工业大学开源软件镜像站  | https://mirrors.njtech.edu.cn/        | 已启用 :white_check_mark: | 自 `v0.1.9.6`，暂无速度报告 |
+| 南阳理工学院开源软件镜像站  | https://mirror.nyist.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
+| 山东大学镜像站             | https://mirrors.sdu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
+| 重庆邮电大学开源镜像站      | https://mirrors.cqupt.edu.cn/         | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
 | 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/          | 已支持但未启用 :large_blue_circle: | 封杀策略过严 |
+
 
 <br>
 
@@ -69,12 +73,12 @@
 
 | 镜像站名称 | 镜像站URL | chsrc 支持 | 备注 |
 |---|---|---|---|
-| 华为开源镜像站   | https://mirrors.huaweicloud.com/ | 已启用 :white_check_mark: | 速度较快，**`v0.1.3`** 开始支持 |
-| 腾讯软件源(公网) | https://mirrors.tencent.com/     | 已启用 :white_check_mark: | **`v0.0.1`** 开始支持 |
-| 阿里巴巴开源镜像站(公网) | https://developer.aliyun.com/mirror/     | 已启用 :white_check_mark: | **`v0.0.1`** 开始支持 |
-| 火山引擎开源软件镜像站   | https://developer.volcengine.com/mirror/ | 已启用 :white_check_mark: | **`v0.1.7`** 开始支持 |
-| 网易开源镜像站 | https://mirrors.163.com/  | 已启用 :white_check_mark: | **`v0.0.1`** 开始支持 |
-| 搜狐开源镜像站 | https://mirrors.sohu.com/ | 已启用 :white_check_mark: | **`v0.0.1`** 开始支持 |
+| 华为开源镜像站   | https://mirrors.huaweicloud.com/                | 已启用 :white_check_mark: | 自 `v0.1.3`，速度较快 |
+| 腾讯软件源(公网) | https://mirrors.tencent.com/                    | 已启用 :white_check_mark: | 自 `v0.0.1`|
+| 阿里巴巴开源镜像站(公网) | https://developer.aliyun.com/mirror/     | 已启用 :white_check_mark: | 自 `v0.0.1` |
+| 火山引擎开源软件镜像站   | https://developer.volcengine.com/mirror/ | 已启用 :white_check_mark: | 自 `v0.1.7` |
+| 网易开源镜像站 | https://mirrors.163.com/                          | 已启用 :white_check_mark: | 自 `v0.0.1` |
+| 搜狐开源镜像站 | https://mirrors.sohu.com/                         | 已启用 :white_check_mark: | 自 `v0.0.1` |
 
 
 
