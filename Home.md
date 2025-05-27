@@ -46,7 +46,8 @@
 |---|---|:-:|---|
 | MirrorZ 校园网镜像站             | https://mirrors.cernet.edu.cn/ | 已启用 :white_check_mark: | 重点关注|
 | 清华大学开源软件镜像站 Tuna       | https://mirrors.tuna.tsinghua.edu.cn/ | 已启用 :white_check_mark: | 重点关注|
-| 上海交通大学Linux用户组—软件源镜像服务 SJTUG | https://mirrors.sjtug.sjtu.edu.cn/ | 已启用 :white_check_mark: | 重点关注 |
+| 上海交通大学**致远**镜像站 SJTUG  | https://mirrors.sjtug.sjtu.edu.cn/ | 已启用 :white_check_mark: | 重点关注 |
+| 上海交通大学**思源**镜像站 SJTUG  | https://mirror.sjtu.edu.cn         | 已启用 :white_check_mark: | 重点关注 |
 | 中国科学技术大学开源软件镜像 USTC | https://mirrors.ustc.edu.cn/     | 已启用 :white_check_mark: | 重点关注 |
 | 北京外国语大学开源软件镜像站 BFSU | https://mirrors.bfsu.edu.cn/     | 已启用 :white_check_mark: | 重点关注 |
 | 浙江大学开源软件镜像站            | https://mirrors.zju.edu.cn/     | 已启用 :white_check_mark: | |
