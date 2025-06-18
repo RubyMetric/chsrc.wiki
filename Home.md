@@ -34,7 +34,7 @@
 
 # 📖教育网镜像站
 
-更新时间：`2025-05-27`
+更新时间：`2025-06-18`
 
 **以下排序方式基于各教育网镜像站的权威性、参考价值、服务质量、镜像站速度等多方面综合考量，是一种主观性较强的排序方式。`chsrc` 将会以此排序作为参考（并非作为标准），适当调整推荐给用户使用的源的顺序。**
 
@@ -61,7 +61,7 @@
 | 南阳理工学院开源软件镜像站  | https://mirror.nyist.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
 | 山东大学镜像站             | https://mirrors.sdu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
 | 重庆邮电大学开源镜像站      | https://mirrors.cqupt.edu.cn/         | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
-| 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/          | 已支持但未启用 :large_blue_circle: | 封杀策略过严 |
+| 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/          | 已启用 :large_blue_circle: | 自 `v0.2.1.3`，曾因封杀策略过严一直未启用 |
 
 
 <br>
