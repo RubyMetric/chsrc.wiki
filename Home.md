@@ -61,7 +61,7 @@
 | 南阳理工学院开源软件镜像站  | https://mirror.nyist.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
 | 山东大学镜像站             | https://mirrors.sdu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
 | 重庆邮电大学开源镜像站      | https://mirrors.cqupt.edu.cn/         | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
-| 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/          | 已启用 :large_blue_circle: | 自 `v0.2.1.3`，曾因封杀策略过严一直未启用 |
+| 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.2.1.3`，曾因封杀策略过严一直未启用 |
 
 
 <br>
