@@ -25,30 +25,31 @@
 
 | 镜像站名称 | 镜像站URL | chsrc 支持 | 备注 |
 |---|---|:-:|---|
-| MirrorZ 校园网镜像站             | https://mirrors.cernet.edu.cn/ | 已启用 :white_check_mark: | 重点关注|
+| 校园网联合镜像站(MirrorZ)         | https://mirrors.cernet.edu.cn/ | 已启用 :white_check_mark: | 重点关注|
 | 清华大学开源软件镜像站 Tuna       | https://mirrors.tuna.tsinghua.edu.cn/ | 已启用 :white_check_mark: | 重点关注|
 | 上海交通大学**致远**镜像站 SJTUG  | https://mirrors.sjtug.sjtu.edu.cn/ | 已启用 :white_check_mark: | 重点关注 |
 | 上海交通大学**思源**镜像站 SJTUG  | https://mirror.sjtu.edu.cn         | 已启用 :white_check_mark: | 重点关注 |
-| 中国科学技术大学开源软件镜像 USTC | https://mirrors.ustc.edu.cn/     | 已启用 :white_check_mark: | 重点关注 |
 | 北京外国语大学开源软件镜像站 BFSU | https://mirrors.bfsu.edu.cn/     | 已启用 :white_check_mark: | 重点关注 |
-| 浙江大学开源软件镜像站            | https://mirrors.zju.edu.cn/     | 已启用 :white_check_mark: | |
-| 兰州大学开源社区镜像站            | https://mirror.lzu.edu.cn/      | 已启用 :white_check_mark: | |
-| 北京大学开源镜像站                | https://mirrors.pku.edu.cn/     | 已启用 :white_check_mark: | |
+| 中国科学技术大学开源软件镜像 USTC | https://mirrors.ustc.edu.cn/     | 已启用 :white_check_mark: | 重点关注 |
+| 浙江大学开源软件镜像站      ZJU   | https://mirrors.zju.edu.cn/     | 已启用 :white_check_mark: | |
+| 吉林大学开源镜像站          JLU   | https://mirrors.jlu.edu.cn/     | 已启用 :white_check_mark: | |
+| 兰州大学开源社区镜像站      LZUOSS | https://mirror.lzu.edu.cn/      | 已启用 :white_check_mark: | |
+| 北京大学开源镜像站         PKU    | https://mirrors.pku.edu.cn/     | 已启用 :white_check_mark: | |
 | 北京交通大学自由与开源软件镜像站   | https://mirror.bjtu.edu.cn/     | 已启用 :white_check_mark: | |
-| 南方科技大学开源软件镜像站        | https://mirrors.sustech.edu.cn/ | 已启用 :white_check_mark: | |
-| 南京大学开源镜像站               |  https://mirrors.nju.edu.cn/    | 已启用 :white_check_mark: | |
-| 西安交通大学软件镜像站           | https://mirrors.xjtu.edu.cn/    | 已启用 :white_check_mark: | 自 `v0.2.2-alpha1`，暂无速度报告 |
-| 华中科技大学开源镜像站 HUST | https://mirrors.hust.edu.cn/         | 已启用 :white_check_mark:  | 速度目前测试较慢，暂时少用其源 |
+| 南方科技大学开源软件镜像站 SUSTech | https://mirrors.sustech.edu.cn/ | 已启用 :white_check_mark: | |
+| 南京大学开源镜像站          NJU  |  https://mirrors.nju.edu.cn/    | 已启用 :white_check_mark: | |
+| 西安交通大学软件镜像站     XJTU  | https://mirrors.xjtu.edu.cn/    | 已启用 :white_check_mark: | 自 `v0.2.2-alpha1`，暂无速度报告 |
+| 华中科技大学开源镜像站 HUST      | https://mirrors.hust.edu.cn/         | 已启用 :white_check_mark:  | 速度目前测试较慢，暂时少用其源 |
 | 中科院软件所智能软件研究中心开源镜像站 | https://mirror.iscas.ac.cn/ | 已启用 :white_check_mark: | 自 `v0.1.9-beta3`，暂无速度报告 |
-| 华南农业大学开源软件镜像站  | https://mirrors.scau.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9-beta3`，暂无速度报告 |
-| 南京工业大学开源软件镜像站  | https://mirrors.njtech.edu.cn/        | 已启用 :white_check_mark: | 自 `v0.1.9.6`，暂无速度报告 |
-| 哈尔滨工业大学开源镜像站    | https://mirrors.hit.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.2.2-alpha1`，暂无速度报告 |
-| 南阳理工学院开源软件镜像站  | https://mirror.nyist.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
-| 山东大学镜像站             | https://mirrors.sdu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
-| 齐鲁工业大学开源软件镜像站  | https://mirrors.qlu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.2.2-alpha1`，暂无速度报告 |
-| 重庆邮电大学开源镜像站      | https://mirrors.cqupt.edu.cn/         | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
-| 重庆大学开源软件镜像站      | https://mirrors.cqu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.2.1.3`，曾因封杀策略过严一直未启用 |
-| 大连东软信息学院开源镜像站  | http://mirrors.neusoft.edu.cn/        | 已启用 :white_check_mark: | 自 `v0.2.2-alpha1`，暂无速度报告 |
+| 哈尔滨工业大学开源镜像站    HIT   | https://mirrors.hit.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.2.2-alpha1`，暂无速度报告 |
+| 华南农业大学开源软件镜像站 SCAU   | https://mirrors.scau.edu.cn/    | 已启用 :white_check_mark: | 自 `v0.1.9-beta3`，暂无速度报告 |
+| 南京工业大学开源软件镜像站 NJTech | https://mirrors.njtech.edu.cn/  | 已启用 :white_check_mark: | 自 `v0.1.9.6`，暂无速度报告 |
+| 南阳理工学院开源软件镜像站 NYIST  | https://mirror.nyist.edu.cn/          | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
+| 山东大学镜像站            SDU    | https://mirrors.sdu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
+| 齐鲁工业大学开源软件镜像站 QLU    | https://mirrors.qlu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.2.2-alpha1`，暂无速度报告 |
+| 重庆邮电大学开源镜像站    CQUPT   | https://mirrors.cqupt.edu.cn/         | 已启用 :white_check_mark: | 自 `v0.1.9.8`，暂无速度报告 |
+| 重庆大学开源软件镜像站     CQU    | https://mirrors.cqu.edu.cn/           | 已启用 :white_check_mark: | 自 `v0.2.1.3`，曾因封杀策略过严一直未启用 |
+| 大连东软信息学院开源镜像站 Neosoft | http://mirrors.neusoft.edu.cn/        | 已启用 :white_check_mark: | 自 `v0.2.2-alpha1`，暂无速度报告 |
 
 <br>
 
