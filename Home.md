@@ -134,10 +134,7 @@
 
 | 镜像站 | 主页域名 | recipe 中出现的其他域名 | 使用处 |
 |---|---|---|---|
-| Tuna | mirrors.tuna.tsinghua.edu.cn | mirror.tuna.tsinghua.edu.cn | OpenWrt |
 | USTC | mirrors.ustc.edu.cn | crates-io.proxy.ustclug.org | Rust Cargo（crates.io 索引代理） |
-| LZUOSS | mirror.lzu.edu.cn | mirrors.lzu.edu.cn | Perl CPAN |
 | Ali | mirrors.aliyun.com | maven.aliyun.com | Java |
-| Tencent | mirrors.tencent.com | mirrors.cloud.tencent.com | Java、npm、PyPI、nodejs-binary、Alpine、OpenWrt、archlinuxcn |
 | Huawei | mirrors.huaweicloud.com | repo.huaweicloud.com | 已作为独立镜像站 `huawei-cdn` 收录 |
 | Volcengine | developer.volcengine.com/mirror | mirrors.volces.com | 测速与源地址 |
